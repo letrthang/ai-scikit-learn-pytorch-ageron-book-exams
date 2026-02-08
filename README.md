@@ -1,4 +1,5 @@
 # ai-scikit-learn-pytorch-ageron-book-exams
+[https://github.com/ageron/handson-mlp](https://github.com/ageron/handson-mlp)
 
 ## MacOS IntelliJ setup prefer venv folder name as `.venv`
 
